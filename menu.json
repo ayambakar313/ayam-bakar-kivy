@@ -1,0 +1,38 @@
+[
+  [
+    "Ayam Bakar 1 Ekor",
+    "1 Ekor Utuh + Sambal + Lalapan",
+    80000,
+    "ayam1.jpg"
+  ],
+  [
+    "Paket Komplit",
+    "Ayam Bakar + Nasi + Es Teh",
+    25000,
+    "paket.jpg"
+  ],
+  [
+    "Ayam Bakar Per Potong",
+    "1 Potong Ayam Bakar + Sambal",
+    20000,
+    "ayam-potong.jpg"
+  ],
+  [
+    "Nasi Putih",
+    "Nasi Putih Hangat",
+    7000,
+    "nasi.jpg"
+  ],
+  [
+    "Sambal Terasi",
+    "Sambal Terasi Pedas",
+    5000,
+    "sambal.jpg"
+  ],
+  [
+    "Es Teh Manis",
+    "Es Teh Manis Segar",
+    5000,
+    "esteh.jpg"
+  ]
+]
